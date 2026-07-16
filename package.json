@@ -1,0 +1,18 @@
+{
+  "name": "mui-code-connect-test",
+  "private": true,
+  "scripts": {
+    "figma:publish": "figma connect publish",
+    "figma:parse": "figma connect parse"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@mui/material": "^6.1.8",
+    "@emotion/react": "^11.13.5",
+    "@emotion/styled": "^11.13.5"
+  },
+  "devDependencies": {
+    "@figma/code-connect": "^1.0.0"
+  }
+}
